@@ -22,6 +22,7 @@ import pandas as pd
 from src.agents.extraction_agent import (
     ExtractionAgentDependencies,
 )
+from src.io.credentials import resolve_openai_api_key
 from src.contracts.agent_input import (
     AgentContext,
     AgentInput,
